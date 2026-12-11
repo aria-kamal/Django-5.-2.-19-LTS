@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{{page_title}}</title>
+</head>
+<body>
+	<h1>{{page_title}}</h1>
+	<h2>{{object.judul}}</h2>
+	<span>Oleh : {{object.penulis}}</span>
+	<span>Ditulis : {{object.publish}}</span>
+	<h2>{{ object.judul }}</h2>
+	<span>Oleh : {{ object.penulis }}</span>
+	<span>Ditulis : {{ object.publish }}</span>
+	<div>{{ object.isi|linebreaks }}</div>
+	<br>
+	<a href="{% url 'blog:list' %}">Kembali</a>
+	<br>
+	<h3>Artikel Lainnya</h3>
+	<ol>
+		{% for artikel in artikel_lain %}
+			<li>
+			<a href="{% url "blog:detail" artikel.slug %}">{{artikel.judul}}</a> - oleh: {{artikel.penulis}}
+			</li>
+		{% endfor %}
+	</ol>
+
+</body>
+</html>
