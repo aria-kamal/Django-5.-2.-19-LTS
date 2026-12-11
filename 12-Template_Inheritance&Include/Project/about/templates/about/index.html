@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block app_css %}
+<link rel="stylesheet" type="text/css" href="{% static 'about/css/styles.css'%}">
+{% endblock app_css %}
+
+{% block header %}
+<h1 class="text-left" style="margin-top=300px">{{heading}}</h1>
+<p class="lead">{{subheading}}</p>
+{% endblock header %}
+
+
+{% block content1 %}
+<div class="container bg-info text-dark shadow-lg position-relative z-2" style="margin-top: -100px;" id="myBody">
+	<div class="row" style="height: 400px;">
+	    <h1>Konten About</h1>
+	</div>
+</div>
+{% endblock content1 %}
+
+{% block content2 %}
+<div class="container bg-primary text-dark shadow-lg position-relative z-3" style="margin-top: -100px;" id="myBody">
+	<div class="row" style="height: 400px;">
+	    <h1>Konten About 2</h1>
+	</div>
+</div>
+{% endblock content2 %}

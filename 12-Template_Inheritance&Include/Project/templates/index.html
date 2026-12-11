@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block header %}
+<h1>{{ heading }}</h1>
+<p class="fg-emphasis-secondary mb-3">{{ subheading }}</p>
+{% endblock header %}
+
+{% block content1 %}
+ <div class="container bg-info text-dark shadow-lg position-relative z-2" style="margin-top: -100px;" id="myBody">
+	<div class="row" style="height: 400px;">
+	    <h1>Konten 1</h1>
+	</div>
+</div>
+{% endblock content1 %}
+
+{% block content2 %}
+<div class="container bg-warning text-white shadow-lg position-relative z-1">
+	<div class="row" style="height: 300px;">
+	    <h1>2</h1>
+	</div>
+</div>
+
+{% endblock content2 %}

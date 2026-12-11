@@ -1,0 +1,12 @@
+#hero-header {
+    background-image: url("/static/about/img/bannerAbout.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 80px; /* Memberi jarak agar teks tidak tertutup navbar */\
+    height: 500px;
+}
+
+#myNav {
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
